@@ -1,7 +1,7 @@
 version: 1
 extends:
-- https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling/v0.1.0/nexus.yml
-- https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling-config/v0.1.0/climatematch-2023.yml
+- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.1.0/nexus.yml
+- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.1.0/climatematch-2023.yml
 
 project:
   doi: 10.5281/zenodo.11201102
@@ -49,7 +49,7 @@ project:
   - Sea Surface Temperature
   - Air Temperature
   - Oceanic Niño Index
-  github: https://github.com/Open-Scholar-Nexus/shree-2023-enso-climate-pacific
+  github: https://github.com/impact-scholars/shree-2023-enso-climate-pacific
   downloads:
   - file: CISP2024-ENSO-Climate-PacificRegion-source-code.zip
     title: Code
