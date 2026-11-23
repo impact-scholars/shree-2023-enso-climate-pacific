@@ -22,3 +22,6 @@ Thumbs.db
 .vscode/
 *.swp
 *.swo
+
+# Written by `oak build`, `oak start` and `oak validate`. Safe to delete.
+myst.oak.yml
