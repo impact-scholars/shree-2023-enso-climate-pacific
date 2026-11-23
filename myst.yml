@@ -1,58 +1,133 @@
 version: 1
 
+# Reconstructed from Zenodo record 11201102 (manuscript PDF, CRediT sheet, figures, code).
 project:
+  id: enso-climate-pacific-region
+  title: Impacts of ENSO on Climate Variable in the Pacific Region
   doi: 10.5281/zenodo.11201102
   date: 2024-05-16
   authors:
-  - name: Anjana Shree R J
+  - name:
+      literal: Anjana Shree R J
+      given: Anjana Shree
+      family: R J
     email: rjanjana2003@gmail.com
     affiliations:
-    - Thiagarajar College, India
+    - Thiagarajar College
     corresponding: true
+    roles:
+    - Conceptualization
+    - Data curation
+    - Formal analysis
+    - Investigation
+    - Methodology
+    - Validation
+    - Visualization
+    - Writing - original draft
+    - Writing - review & editing
   - name: Kimia Marvi
     email: kimia.marvi.33@gmail.com
     affiliations:
-    - University of Teheran, Iran
+    - University of Tehran
     corresponding: true
+    roles:
+    - Conceptualization
+    - Data curation
+    - Formal analysis
+    - Investigation
+    - Methodology
+    - Validation
+    - Visualization
+    - Writing - original draft
+    - Writing - review & editing
   - name: Kirtana Sunil Phatnani
     email: kirtanaphatnani99@gmail.com
     orcid: 0000-0001-9988-1167
     affiliations:
-    - Fractal Analytics, India
+    - Fractal Analytics
     corresponding: true
+    roles:
+    - Conceptualization
+    - Data curation
+    - Formal analysis
+    - Investigation
+    - Methodology
+    - Validation
+    - Visualization
+    - Writing - original draft
+    - Writing - review & editing
   - name: Neil Marc Sordilla
     email: nmsordilla@gmail.com
     affiliations:
-    - Hasselt University, Belgium
+    - Hasselt University
     corresponding: true
+    roles:
+    - Conceptualization
+    - Data curation
+    - Formal analysis
+    - Investigation
+    - Methodology
+    - Writing - original draft
+    - Writing - review & editing
   - name: Eligio Maure
     email: eligiomaure@gmail.com
     affiliations:
-    - Navagis Inc., Mozambique
+    - Navagis Inc.
     corresponding: true
+    roles:
+    - Conceptualization
+    - Data curation
+    - Formal analysis
+    - Investigation
+    - Methodology
+    - Project administration
+    - Resources
+    - Supervision
+    - Validation
+    - Visualization
+    - Writing - review & editing
   - name: Danny McCulloch
     email: dm575@exeter.ac.uk
     affiliations:
-    - University of Exeter, United Kingdom
+    - University of Exeter
     corresponding: true
-
-  toc:
-  - file: index.md
-
-  id: enso-climate-pacific-region
-  title: Impacts of ENSO on Climate Variable in the Pacific Region
+    roles:
+    - Conceptualization
+    - Data curation
+    - Formal analysis
+    - Investigation
+    - Methodology
+    - Project administration
+    - Resources
+    - Supervision
+    - Validation
+    - Writing - review & editing
   keywords:
   - ENSO
   - Sea Surface Temperature
   - Air Temperature
   - Oceanic Niño Index
   github: https://github.com/impact-scholars/shree-2023-enso-climate-pacific
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=VkbldtZCzfA
   - file: CISP2024-ENSO-Climate-PacificRegion-source-code.zip
     title: Code
-  - file: CISP2024-ENSO-Climate-PacificRegion-supplementary-materials.zip
-    title: Supplementary material
   options:
+    youtube: https://www.youtube.com/watch?v=VkbldtZCzfA
     oaktree-sapling:
       version: v0.4.0-dev.12
       edition: climatematch-2023
